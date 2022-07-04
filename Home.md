@@ -1,4 +1,6 @@
-Welcome to the reinforcement-learning-discord-wiki wiki!
+Welcome to the [andyljones](https://github.com/andyljones)
+/
+[reinforcement-learning-discord-wiki](https://github.com/andyljones/reinforcement-learning-discord-wiki) reinforcement-learning-discord-wiki wiki!
 This is the wiki for the [reinforcement learning Discord](https://discord.gg/xhfNqQv).
 
 ## Contents
